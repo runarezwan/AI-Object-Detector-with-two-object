@@ -1,6 +1,8 @@
 # AI-Object-Detector-with-two-object
 https://teachablemachine.withgoogle.com/models/ap7JNllB8/
 # Teachable Machine Image Classification Model
+![mobile and charger](https://github.com/user-attachments/assets/ddc888c5-6f5c-481f-a315-619019c88855)
+![mobile only](https://github.com/user-attachments/assets/f2a09918-15c8-4ada-817d-1e7a3ce9c50e)
 
 This repository contains an Image Classification model trained using [Google Teachable Machine](https://teachablemachine.withgoogle.com/). The model is capable of recognizing different classes of images in real-time through a web browser.
 
